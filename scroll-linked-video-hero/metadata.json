@@ -1,0 +1,5 @@
+{
+  "name": "Scroll-Linked Video Hero",
+  "description": "A scroll-linked website hero section using GSAP ScrollTrigger to scrub a video's currentTime and reveal a glassmorphism text box.",
+  "requestFramePermissions": []
+}
